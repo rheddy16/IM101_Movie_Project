@@ -1,0 +1,29 @@
+rules_version = '2';
+
+// Rules after the REST API integration.
+// Paste these into Firebase Console -> Firestore Database -> Rules -> Publish.
+//
+// The website now reads and writes ALL data through the REST API (IM_SIA).
+// The backend uses the Admin SDK, which is NOT affected by these rules,
+// so the API keeps working while browsers can no longer change data directly.
+// The API itself checks login and ownership (middleware/authMiddleware.js
+// and controllers/recordController.js).
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Public catalog data: anyone may read, only the API may write.
+    match /movies/{id}      { allow read: if true; allow write: if false; }
+    match /genres/{id}      { allow read: if true; allow write: if false; }
+    match /directors/{id}   { allow read: if true; allow write: if false; }
+    match /actors/{id}      { allow read: if true; allow write: if false; }
+    match /reviews/{id}     { allow read: if true; allow write: if false; }
+    match /movieActors/{id} { allow read: if true; allow write: if false; }
+
+    // ID counters are only used by the API now.
+    match /counters/{id}    { allow read, write: if false; }
+
+    // Everything else is closed.
+    match /{document=**}    { allow read, write: if false; }
+  }
+}
