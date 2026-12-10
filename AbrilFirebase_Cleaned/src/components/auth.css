@@ -1,0 +1,97 @@
+
+.auth-wrapper {
+  background: #131722;
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.auth-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid rgba(255,255,255,0.09);
+}
+
+.auth-title {
+  color: #c4b5fd;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.user-status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: rgba(139,92,246,0.15);
+  color: #c4b5fd;
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+}
+
+.auth-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-controls input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: #090d16;
+  color: white;
+  outline: none;
+}
+
+.auth-controls input:focus {
+  border-color: #8b5cf6;
+}
+
+.auth-buttons-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-buttons-grid p {
+  overflow-wrap: anywhere;
+  color: #c4c8d2;
+}
+
+.google-button {
+  padding: 13px;
+  background: #f5f5f7;
+  color: #171923;
+  border: 0;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.google-button:hover:not(:disabled) {
+  background: #ddd6fe;
+}
+
+.logout-button {
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #713f8e;
+  background: #241c35;
+  color: #ddd6fe;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.logout-button:hover:not(:disabled) {
+  background: #382650;
+}
+
+.auth-wrapper button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

@@ -1,0 +1,201 @@
+
+.database-panel {
+  margin-top: 20px;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 15px;
+  background: #131722;
+}
+
+.database-panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.database-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.database-tabs button {
+  flex: 1 1 130px;
+}
+
+.collection-manager {
+  margin-top: 25px;
+}
+
+.collection-manager h3 {
+  color: #c4b5fd;
+  margin-bottom: 16px;
+}
+
+.collection-manager label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #e5e7eb;
+}
+
+.collection-manager textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.collection-manager select,
+.collection-manager input:not([type="checkbox"]),
+.collection-manager textarea {
+  background: #090d16;
+  border: 1px solid rgba(255,255,255,0.12);
+  color: white;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.record-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.record-list .movie-card {
+  padding: 18px;
+  overflow-wrap: anywhere;
+  background: #191f2c;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+}
+
+.record-list p {
+  color: #9299a9;
+  font-size: 0.9rem;
+}
+
+.record-list strong {
+  color: white;
+}
+
+.database-panel button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.database-panel .update-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.database-panel .update-button {
+  background: #29233e;
+  color: #c4b5fd;
+  border: 1px solid #55447e;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.database-panel .delete-button {
+  background: #4a1d2b;
+  color: #fca5a5;
+  border: 1px solid #7f3042;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .database-panel {
+    padding: 15px;
+  }
+
+  .database-panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .database-tabs {
+    flex-direction: column;
+  }
+
+  .record-list {
+    grid-template-columns: 1fr;
+  }
+
+  .database-panel .update-row {
+    flex-direction: column;
+  }
+}
+
+/* MOVIE CAST MANAGER */
+
+.movie-cast-manager {
+  margin-top: 35px;
+  padding: 22px;
+  background: #191f2c;
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 12px;
+}
+
+.movie-cast-manager h3 {
+  color: #c4b5fd;
+  margin-bottom: 10px;
+}
+
+.movie-cast-manager > p {
+  color: #9299a9;
+  line-height: 1.6;
+}
+
+.movie-cast-manager .input-group {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.assigned-actors {
+  margin-top: 25px;
+}
+
+.assigned-actors h4 {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.assigned-actor-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 10px;
+  background: #090d16;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 9px;
+}
+
+.assigned-actor-card strong {
+  color: white;
+}
+
+.assigned-actor-card p {
+  color: #a78bfa;
+  margin-bottom: 0;
+  font-size: 0.9rem;
+}
+
+
+@media (max-width: 600px) {
+  .movie-cast-manager {
+    padding: 15px;
+  }
+
+  .assigned-actor-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
